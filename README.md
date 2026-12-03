@@ -1,6 +1,6 @@
 # A Friendly Agent Spawn
 
-Premium React/Vite/Tailwind sales frontend for a MY AI CLAW / I2C example offer.
+Premium React/Vite/Tailwind sales frontend for the MYAICLAW repository and a MY AI CLAW / I2C example offer.
 
 ## Purpose
 This project turns the attached `MY AI CLAW — Upgrade 1.1: A Friendly Agent Spawn` concept into a quality sales-page frontend with supporting pages for:
