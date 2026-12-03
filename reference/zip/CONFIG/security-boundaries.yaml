@@ -1,0 +1,40 @@
+version: "1.1"
+
+credential_rules:
+  forbidden_locations:
+    - prompts
+    - source_code
+    - git_repositories
+    - ordinary_memory
+    - logs
+    - screenshots
+    - project_docs
+
+wallet_model:
+  founder_master:
+    agent_access: "none"
+  treasury:
+    access: "controlled"
+    recommended_controls:
+      - multisig
+      - hardware_wallet
+      - transaction_policy
+  operations:
+    access: "least_privilege"
+    balance: "limited"
+  development:
+    purpose: "testing"
+  experimental:
+    purpose: "isolated_high_risk_protocol_testing"
+    balance: "limited"
+  testnet:
+    purpose: "testnet_only"
+
+transaction_approval:
+  low_risk: "policy_based"
+  medium_risk: "policy_based_with_logging"
+  high_risk: "A1 approval or explicitly established human-controlled authorization"
+
+ciso:
+  can_block_production: true
+  can_require_remediation: true

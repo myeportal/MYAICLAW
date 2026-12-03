@@ -1,0 +1,19 @@
+version: "1.1"
+loop:
+  observe: "collect current project state"
+  orient: "compare state with desired outcome"
+  plan: "create executable task graph"
+  delegate: "assign tasks by skill and permission"
+  execute: "run approved work"
+  verify: "test and independently review"
+  secure: "run CISO/security gates"
+  report: "summarize evidence and blockers"
+  learn: "capture reusable knowledge"
+  improve: "update skills/assets when justified"
+  repeat: true
+
+non_negotiables:
+  - "Never claim work was completed when it was not verified."
+  - "Never fabricate evidence."
+  - "Never expose credentials."
+  - "Never bypass approval controls."

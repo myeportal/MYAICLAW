@@ -1,0 +1,37 @@
+version: "1.1"
+name: "idea-to-company"
+
+stages:
+  - intake
+  - problem_definition
+  - research
+  - idea_score
+  - devil_advocate
+  - business_simulation
+  - business_model
+  - customer_definition
+  - product_definition
+  - architecture
+  - security_design
+  - legal_risk_scan
+  - build
+  - qa
+  - security_gate
+  - deployment
+  - launch
+  - first_10_customers
+  - analytics
+  - learning
+  - iteration
+  - scale
+
+gates:
+  security_gate:
+    owner: "CISO"
+    can_block: true
+  financial_gate:
+    owner: "TREASURY"
+    high_risk_requires_A1: true
+  strategic_gate:
+    owner: "A2"
+    high_impact_requires_A1: true

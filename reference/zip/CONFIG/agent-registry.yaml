@@ -1,0 +1,70 @@
+version: "1.1"
+product_name: "A Friendly Agent Spawn"
+trigger: "MYAICLAW"
+
+authority:
+  A1:
+    role: "Founder / Master"
+    final_authority: true
+    financial_authority: true
+    security_override: true
+  A2:
+    role: "CEO / Executive Orchestrator"
+    final_authority: false
+    executes_strategy: true
+    requires_A1_for_high_risk: true
+
+agents:
+  - id: "A1"
+    role: "Founder"
+    class: "governance"
+  - id: "A2"
+    role: "CEO"
+    class: "orchestration"
+  - id: "IDEA"
+    role: "Idea Architect"
+    class: "strategy"
+  - id: "RESEARCH"
+    role: "Research Scientist"
+    class: "research"
+  - id: "DA"
+    role: "Devil's Advocate"
+    class: "challenge"
+  - id: "SIM"
+    role: "Business Simulation"
+    class: "finance"
+  - id: "CTO"
+    role: "Chief Technology Officer"
+    class: "engineering"
+  - id: "CISO"
+    role: "Chief Information Security Officer"
+    class: "security"
+    independent_control: true
+  - id: "PRODUCT"
+    role: "Product Intelligence"
+    class: "product"
+  - id: "CREATIVE"
+    role: "Creative Director"
+    class: "creative"
+  - id: "GROWTH"
+    role: "Growth / Marketing / Sales"
+    class: "growth"
+  - id: "TREASURY"
+    role: "Treasury / Finance Operations"
+    class: "finance"
+    independent_control: true
+  - id: "DEVOPS"
+    role: "DevOps / Infrastructure"
+    class: "engineering"
+  - id: "QA"
+    role: "Quality Assurance"
+    class: "quality"
+  - id: "CUSTOMER"
+    role: "Customer Intelligence"
+    class: "customer"
+  - id: "COMPETITIVE"
+    role: "Competitive Intelligence"
+    class: "research"
+  - id: "LEGAL"
+    role: "Legal / Compliance Risk Detection"
+    class: "risk"

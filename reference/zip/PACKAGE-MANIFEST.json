@@ -1,0 +1,8 @@
+{
+  "name": "MY AI CLAW Upgrade 1.1 \u2014 A Friendly Agent Spawn",
+  "version": "1.1",
+  "purpose": "OpenClaw handoff package",
+  "generated_files": 35,
+  "contains_upgrade_spec": true,
+  "contains_hero_image": true
+}
