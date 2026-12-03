@@ -66,9 +66,9 @@ const outcomeCards = [
 const offerBullets = [
   'Premium conversion-focused sales page front end',
   'Dark executive command-center visual system',
-  'Sales page, thank-you, help, contact, and download surfaces',
-  'YouTube embed-ready section for future VSL or walkthrough',
-  'Stripe checkout handoff points ready for backend wiring',
+  'Sales page, thank-you, help, contact, and delivery-center surfaces',
+  'YouTube/VSL-ready media section for founder walkthroughs',
+  'Buyer journey prepared for Stripe checkout and digital fulfillment',
   'Copy and structure aligned to MY AI CLAW + I2C direction',
 ]
 
@@ -99,8 +99,9 @@ const pages = {
   download: '/download',
 }
 
-const checkoutUrl = '#checkout'
+const checkoutUrl = '/download'
 const emailAddress = 'ocmvp@agentmail.to'
+const supportWindow = 'Monday–Friday · founder support replies within 1 business day'
 
 function usePathname() {
   const [pathname, setPathname] = useState(window.location.pathname)
@@ -181,7 +182,7 @@ function Shell({ children, navigate }) {
               className="inline-flex min-h-11 items-center justify-center rounded-2xl bg-gradient-to-r from-gold to-brand2 px-5 font-bold text-slate-950 shadow-glow"
               onClick={() => navigate('/download')}
             >
-              Get the System
+              Get Access
             </button>
           </nav>
         </div>
@@ -196,6 +197,7 @@ function Shell({ children, navigate }) {
             <p className="mt-3 max-w-2xl text-sm leading-7 text-muted">
               Premium founder-facing sales frontend for MY AI CLAW — built to sell controlled execution, not empty automation hype.
             </p>
+            <p className="mt-2 text-xs uppercase tracking-[0.16em] text-muted">Support window: {supportWindow}</p>
           </div>
           <div className="flex flex-wrap gap-3 md:justify-end">
             <button className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-muted" onClick={() => navigate('/help')}>Help</button>
@@ -227,7 +229,7 @@ function HomePage({ navigate }) {
 
             <div className="mt-8 flex flex-wrap gap-3 max-md:flex-col">
               <button className="inline-flex min-h-12 items-center justify-center rounded-2xl bg-gradient-to-r from-gold to-brand2 px-6 font-bold text-slate-950 shadow-glow" onClick={() => navigate('/download')}>
-                Start the spawn
+                Get access now
               </button>
               <button className="inline-flex min-h-12 items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-6 font-bold text-ink" onClick={() => navigate('#offer')}>
                 See the offer
@@ -236,7 +238,7 @@ function HomePage({ navigate }) {
 
             <div className="mt-8 flex flex-wrap gap-3 text-sm text-muted">
               <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2">Founder authority stays intact</span>
-              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2">Stripe-ready frontend path</span>
+              <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2">Buyer journey mapped end-to-end</span>
               <span className="rounded-full border border-white/10 bg-white/5 px-4 py-2">YouTube/VSL block ready</span>
             </div>
           </div>
@@ -263,6 +265,16 @@ function HomePage({ navigate }) {
               <span key={step} className="rounded-full border border-white/10 bg-slate-950/70 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-muted">
                 {step}
               </span>
+            ))}
+          </div>
+          <div className="mt-5 grid gap-4 md:grid-cols-4">
+            {[
+              'Controlled founder command layer',
+              'Idea scoring before wasteful execution',
+              'Security and release boundaries built in',
+              'Ready to connect to checkout and fulfillment',
+            ].map((item) => (
+              <div key={item} className="rounded-3xl border border-white/10 bg-slate-950/55 px-4 py-4 text-sm text-muted">{item}</div>
             ))}
           </div>
         </div>
@@ -318,11 +330,11 @@ function HomePage({ navigate }) {
       <section className="py-20 max-md:py-14">
         <div className="mx-auto grid w-[min(1180px,calc(100%-32px))] gap-8 xl:grid-cols-[.95fr_1.05fr]">
           <div className="rounded-[2rem] border border-white/10 bg-white/5 p-6 shadow-glow">
-            <span className="text-xs font-black uppercase tracking-[0.2em] text-gold">Future video block</span>
-            <h3 className="mt-3 text-3xl font-black tracking-[-0.04em] max-md:text-2xl">Drop the YouTube sales walkthrough here later.</h3>
-            <p className="mt-4 text-muted leading-7">The structure is already ready for a VSL, founder walkthrough, or cinematic product overview without redesigning the whole page.</p>
+            <span className="text-xs font-black uppercase tracking-[0.2em] text-gold">Sales walkthrough block</span>
+            <h3 className="mt-3 text-3xl font-black tracking-[-0.04em] max-md:text-2xl">Use this slot for the founder walkthrough, VSL, or product demo.</h3>
+            <p className="mt-4 text-muted leading-7">The layout is already shaped for the trust-building media moment that explains the system, shows the flow, and makes the offer easier to buy.</p>
             <div className="mt-6 flex min-h-[320px] items-center justify-center rounded-[1.5rem] border border-dashed border-white/15 bg-slate-950/70 p-6 text-center text-sm text-muted">
-              YouTube / hosted video embed placeholder
+              YouTube / hosted video embed area
             </div>
           </div>
 
@@ -369,14 +381,14 @@ function HomePage({ navigate }) {
             </div>
 
             <div className="mt-8 flex flex-wrap gap-3 max-md:flex-col">
-              <a className="inline-flex min-h-12 items-center justify-center rounded-2xl bg-gradient-to-r from-gold to-brand2 px-6 font-bold text-slate-950 shadow-glow" href={checkoutUrl}>
-                Connect Stripe checkout
-              </a>
+              <button className="inline-flex min-h-12 items-center justify-center rounded-2xl bg-gradient-to-r from-gold to-brand2 px-6 font-bold text-slate-950 shadow-glow" onClick={() => navigate(checkoutUrl)}>
+                Get access to the delivery flow
+              </button>
               <button className="inline-flex min-h-12 items-center justify-center rounded-2xl border border-white/10 bg-white/5 px-6 font-bold text-ink" onClick={() => navigate('/thank-you')}>
                 Preview thank-you flow
               </button>
             </div>
-            <p className="mt-4 text-sm text-muted">Checkout button is intentionally ready for Stripe wiring rather than pretending payments are already live.</p>
+            <p className="mt-4 text-sm text-muted">This flow is structured for Stripe and delivery wiring next, without pretending payments or fulfillment are live before they are.</p>
           </div>
         </div>
       </section>
@@ -445,7 +457,7 @@ function ThankYouPage({ navigate }) {
     <UtilityPage
       eyebrow="Thank you"
       title="Your purchase flow is ready for the next backend step."
-      body="Use this as the thank-you destination after Stripe checkout. It can confirm the order, explain the next step, and route the buyer into download, onboarding, or support."
+      body="Use this as the thank-you destination after Stripe checkout. It can confirm the order, explain the next step, and route the buyer into delivery, onboarding, or support."
       navigate={navigate}
     >
       <div className="grid gap-4 md:grid-cols-3">
@@ -461,12 +473,12 @@ function DownloadPage({ navigate }) {
   return (
     <UtilityPage
       eyebrow="Download"
-      title="Digital delivery page stub for the Stripe handoff."
+      title="Digital delivery center for the Stripe handoff."
       body="This page can hold the protected file delivery, onboarding link, vault access, or product instructions once the checkout and fulfillment layer is connected."
       navigate={navigate}
     >
       <div className="rounded-[1.5rem] border border-dashed border-gold/30 bg-gold/10 p-6 text-sm leading-7 text-muted">
-        Placeholder delivery state: replace this with the actual secure download link, member access path, license instructions, or onboarding checklist after Stripe fulfillment is wired.
+        Delivery-center placeholder: replace this with the actual secure download link, member access path, license instructions, or onboarding checklist after Stripe fulfillment is wired.
       </div>
     </UtilityPage>
   )
@@ -494,7 +506,7 @@ function ContactPage({ navigate }) {
     <UtilityPage
       eyebrow="Contact"
       title="Contact page ready for founder support or sales follow-up."
-      body="Keep the contact path simple and premium. Right now this page uses the configured internal mailbox as a visible placeholder until a public-facing support inbox is finalized."
+      body="Keep the contact path simple and premium. This page currently uses the configured operational mailbox until the final branded support inbox is finalized."
       navigate={navigate}
     >
       <div className="rounded-[1.5rem] border border-white/10 bg-slate-950/65 p-6">
@@ -503,7 +515,7 @@ function ContactPage({ navigate }) {
           {emailAddress}
         </a>
         <p className="mt-3 text-sm leading-7 text-muted">
-          Swap this for the final branded support/contact address once the project moves from demo frontend into live customer routing.
+          Planned upgrade: swap this for the final branded support/contact address once the project moves from example frontend into live customer routing.
         </p>
       </div>
     </UtilityPage>
